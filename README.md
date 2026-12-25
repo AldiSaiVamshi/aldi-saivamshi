@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Aldi Sai Vamshi 👋
 
-<!--
-**aldisaivamshi-cpu/aldisaivamshi-cpu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Student developer building full-stack web apps and learning by shipping projects.
 
-Here are some ideas to get you started:
+### 🚀 Currently Building
+- **Project Dhurandhar** - A mission-based learning website to learn any topic through structured missions
+- **TaskManager Extension** - A JavaScript browser extension for managing daily tasks
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+HTML • CSS • JavaScript • TypeScript • Node.js • Python • Flask
+
+### 📌 Featured Projects
+- Project-Dhurandhar - Mission-based learning platform
+- TaskManager-Extension - Productivity browser extension
+- TODO-flask-project - Flask-based task manager
+- load_balance - Python load balancing project
+
+### 📊 Proof of Work
+- 15 public repositories
+- 96 contributions in the last year
+- 40 commits in December 2026 across 2 active projects
+
+### 📫 Connect
+- GitHub: @aldisaivamshi-cpu
+- LinkedIn: https://www.linkedin.com/in/sai-vamshi-aldi-8b3497384/
